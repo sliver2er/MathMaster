@@ -14,6 +14,7 @@
 - If you are not sure, search official docs using context7 which is one of subagents.
 - When you are first asked try to get onboarded by using subagent to read the files needed.
 - Before trying set up a plan to modify multiple files, read the file structure using subagents.
+- ASK TO USER if anything is not sure.
 
 ## Code Style Guidelines
 
@@ -37,18 +38,15 @@
 
 - NEVER suggest or offer staging files with git add commands
 - When asking questions, always provide multiple numbered options when appropriate:
-
   - Format as a numbered list: `1. Option one, 2. Option two, 3. Option three`
   - Example: `1. Yes, continue with the changes, 2. Modify the approach, 3. Stop and cancel the operation`
 
 - When analyzing code for improvement:
-
   - Present multiple implementation variants as numbered options
   - For each variant, provide at least 3 bullet points explaining the changes, benefits, and tradeoffs
   - Format as: "1. [short exmplanation of variant or shorly Variant]" followed by explanation points
 
 - When implementing code changes:
-
   - If the change wasn't preceded by an explanation or specific instructions
   - Include within the diff a bulleted list explaining what was changed and why
   - Explicitly note when a solution is opinionated and explain the reasoning

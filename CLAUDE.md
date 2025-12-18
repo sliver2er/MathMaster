@@ -30,6 +30,8 @@
   - Use minimal comments and only in Korean
   - Add comments only when code clarity is insufficient or to explain non-standard solutions (like using `any`) or hard to read / understand code sections
   - Don't use JSDoc style function header comments
+- **Memoizations**:
+  - React compiler is enabled, so don't use `useCallback()` or `useMemo()`.
 
 ## Communication Style
 
